@@ -8,11 +8,11 @@
 <body>
     <h1 aligen-center> <U>MY PORTFOLIO </U></h1>
     <br>
-<img src="IMG.jpg" alt="image" width="100px" height="110px">
+<img src="Rakesh Photo.jpg" alt="image" width="100px" height="110px">
     <SECTION>
         <h2>HOME SECTION: </h2> 
-        <H4> NAME: Rakesh vishwanath </H4>
-        <h4> EMAIL: rakesh.vishwanath@example.com </h4>
+        <H4> NAME: Rakesh Vishwanath </H4>
+        <h4> EMAIL: vishwanathrakesh2006@gmail.com  </h4>
         <h4> Website Developer </h4>
     </SECTION>
     <HR>
